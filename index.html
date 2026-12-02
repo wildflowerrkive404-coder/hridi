@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Human Anatomy Encyclopedia</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #f2f5f0;
+    color: #24352c;
+}
+
+header {
+    background: #183d30;
+    color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 25px;
+}
+
+header span {
+    color: #b6d5bd;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background: #dce9df;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #52675a;
+    margin-bottom: 25px;
+}
+
+.search {
+    padding: 14px;
+    width: 85%;
+    max-width: 450px;
+    border: 1px solid #b5c8ba;
+    border-radius: 25px;
+    font-size: 15px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.organ-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #00000010;
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+}
+
+.organ-image {
+    background: #e7eee8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 350px;
+    padding: 20px;
+}
+
+.organ-image img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 12px;
+    object-fit: contain;
+}
+
+.organ-info {
+    padding: 35px;
+}
+
+.organ-info h2 {
+    color: #24543c;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #829487;
+    margin-bottom: 25px;
+}
+
+.section {
+    margin: 22px 0;
+}
+
+.section h3 {
+    color: #326c4b;
+    margin-bottom: 8px;
+}
+
+.section p, .section li {
+    line-height: 1.7;
+    color: #526258;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.facts {
+    background: #eaf2eb;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+button {
+    background: #24543c;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #3c7656;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #183d30;
+    color: white;
+    margin-top: 50px;
+}
+
+@media(max-width: 700px) {
+    .organ-card {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ANATOMY<span> .ORG</span></h1>
+    <p>Explore Human Body</p>
+</header>
+
+<section class="hero">
+    <h2>The Human Anatomy</h2>
+    <p>Discover the structure, functions and secrets of the human body.</p>
+
+    <input
+        class="search"
+        id="search"
+        type="text"
+        placeholder="Search an organ..."
+    >
+</section>
+
+<div class="container">
+
+<div class="organ-card" id="organCard">
+
+    <div class="organ-image">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Diagram_of_the_human_heart_%28cropped%29.svg"
+          alt="Human heart anatomy"
+        >
+    </div>
+
+    <div class="organ-info">
+
+        <h2>Human Heart</h2>
+        <p class="subtitle">Cardiovascular System | Muscular Organ</p>
+
+        <div class="section">
+            <h3>01. Introduction</h3>
+            <p>
+                The heart is a muscular organ that pumps blood
+                throughout the human body. It is an essential
+                part of the circulatory system.
+            </p>
+        </div>
+
+        <div class="section">
+            <h3>02. Location</h3>
+            <p>
+                The heart is located in the thoracic cavity,
+                between the two lungs, slightly towards the
+                left side of the chest.
+            </p>
+        </div>
+
+        <div class="section">
+            <h3>03. Structure</h3>
+            <ul>
+                <li>Four chambers</li>
+                <li>Two atria (upper chambers)</li>
+                <li>Two ventricles (lower chambers)</li>
+                <li>Four major valves</li>
+                <li>Cardiac muscle tissue</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>04. Main Functions</h3>
+            <ul>
+                <li>Pumps oxygenated blood to the body.</li>
+                <li>Sends deoxygenated blood to the lungs.</li>
+                <li>Maintains blood circulation.</li>
+                <li>Helps deliver nutrients and oxygen to cells.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>05. Common Disorders</h3>
+            <ul>
+                <li>Coronary artery disease</li>
+                <li>Arrhythmia</li>
+                <li>Heart valve disorders</li>
+                <li>Congenital heart defects</li>
+            </ul>
+        </div>
+
+        <div class="facts">
+            <h3>Did You Know?</h3>
+            <p>
+                The heart has its own electrical conduction
+                system that helps coordinate its heartbeat.
+            </p>
+        </div>
+
+        <button onclick="window.print()">Print Details</button>
+
+    </div>
+</div>
+
+</div>
+
+<footer>
+    <p>ANATOMY.ORG | Learn • Explore • Discover</p>
+    <p>Educational purposes only</p>
+</footer>
+
+<script>
+const search = document.getElementById("search");
+const card = document.getElementById("organCard");
+
+search.addEventListener("input", function() {
+    const value = this.value.toLowerCase();
+
+    if ("heart human heart".includes(value) || value === "") {
+        card.style.display = "grid";
+    } else {
+        card.style.display = "none";
+    }
+});
+</script>
+
+</body>
+</html>
